@@ -4,7 +4,7 @@
 > Fork of [ItsNerisma/CivSwitchFS](https://github.com/ItsNerisma/CivSwitchFS) adapted for LDN delivery. Changes vs upstream (delivery only, payload code in `src/` untouched):
 > - `npm run build` writes the single-file payload to `payload.js` at the repository root (instead of `dist/core.js`); a prebuilt copy is committed.
 > - README documents the LDN flow: put `payload.js` in `switch/payload.js` on the SD card of a Switch 1 running [civswitch-ldn-nx](https://github.com/Simonko-912/civswitch-ldn-nx), join the lobby, press ZL — the payload goes over local wireless, no PC or Wi-Fi needed.
-> - `npm run send` / `npm run persist:install` kept as direct-IP fallback.
+> - `npm run send` / `npm run persist` kept as direct-IP fallback.
 
 > [!CAUTION]
 > Beware that this FS exploit is not 100% safe, it could corrupt your save, cache or worse. We had reported bricks on forks using that FS implementation as a base (BEFORE [4049cd7](https://github.com/ItsNerisma/CivSwitchFS/commit/4049cd716147bff5dd17ecb545da857f9a453a7f)). No bricks reported yet for this repo alone, but very well could be. Read [BRICK_RISKS.md](BRICK_RISKS.md) for a full explanation.
