@@ -130,7 +130,7 @@ If failures continue across several runs with the same symptoms (no canary flip,
 
 After the main payload reports success, you can send follow-up payloads and use the `globalThis.fspSrv` handle to perform filesystem operations.
 
-An example can be found in [examples/user-storage](examples/user-storage).
+An example can be found in [examples/user-storage.mjs](examples/user-storage.mjs).
 
 ---
 
